@@ -1,5 +1,6 @@
-My work focuses on AI research and inference engineering for LLMs and SLMs, with an emphasis on quantization, fine-tuning, low-precision computation, and GPU kernels in Triton/CUDA.
+I study Data Science and Applications at the Indian Institute of Technology Madras. Here you’ll find my independent research on artificial intelligence, my studies and academic performance in the bachelor’s program, and open-source projects.
 
-I maintain Huyawo and write about AI, engineering, and research at [antoniovfranco.com](https://antoniovfranco.com/)
+I write about my research and study notes in:
+[antoniovfranco.com](https://antoniovfranco.com/)
 
 For projects and work: contact@antoniovfranco.com
