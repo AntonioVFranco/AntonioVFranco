@@ -6,5 +6,4 @@ I write about my research and study notes in:
 For projects and work: contact@antoniovfranco.com
 
 Or send a DM to:
-[linkedin.com/in/antoniovfranco]
-(https://www.linkedin.com/in/antoniovfranco)
+[linkedin.com/in/antoniovfranco](https://www.linkedin.com/in/antoniovfranco)
